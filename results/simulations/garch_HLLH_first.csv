@@ -1,0 +1,5 @@
+"group","study","noise","case","n","p","s","m","method","alpha","tol","reps","mean_Khat","sec_per_rep","P_noFalse","n_fail","K","MSE","RI","n_le-3","n_-2","n_-1","n_0","n_+1","n_+2","n_ge+3","det_z1","mae_z1","det_z2","mae_z2","det_z3","mae_z3","det_z4","mae_z4","spurious_per_rep","det_mean","P_exact"
+"garch","G5","garch-ind","s0m0",500,1000,0,0,"HLLH_first",39,19,200,0,0.7458,1,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"garch","G5","garch-common","s0m0",500,1000,0,0,"HLLH_first",39,19,200,0.01,0.780865,0.99,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"garch","G5","arfima0.3","s0m0",500,1000,0,0,"HLLH_first",39,19,200,0.495,0.89688,0.59,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"garch","G5","garch-common","s50m1",500,1000,50,1,"HLLH_first",39,19,200,3.955,0.81151,NA,0,4,0.045,0.989499398797595,0,0,9,191,0,0,0,0.985,1.0943123538916,0.985,1.14608211397994,0.985,1.0354524244206,0.995,1.02362074721873,0.005,0.9875,0.955

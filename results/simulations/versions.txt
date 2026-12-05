@@ -1,0 +1,7 @@
+ecp 3.1.6 
+InspectChangepoint 1.2 
+changepoint.geo 1.0.3 
+HDCD 1.1 
+hdbinseg 1.0.1 
+R version 4.1.2 (2021-11-01) 
+RNG: Mersenne-Twister Inversion Rejection 

@@ -1,0 +1,8 @@
+file,seizure_id_1based,onset_seconds,offset_seconds,duration_seconds,sample_rate_hz,onset_sample_0based,offset_sample_0based_exclusive,onset_sample_1based_inclusive,last_seizure_sample_1based_inclusive,n_samples_in_interval,interval_convention,annotation_source,source_time_resolution
+chb01_03.edf,1,2996,3036,40,256.0,766976,777216,766977,777216,10240,"[onset,offset)",chb01-summary.txt,seconds
+chb01_04.edf,1,1467,1494,27,256.0,375552,382464,375553,382464,6912,"[onset,offset)",chb01-summary.txt,seconds
+chb01_15.edf,1,1732,1772,40,256.0,443392,453632,443393,453632,10240,"[onset,offset)",chb01-summary.txt,seconds
+chb01_16.edf,1,1015,1066,51,256.0,259840,272896,259841,272896,13056,"[onset,offset)",chb01-summary.txt,seconds
+chb01_18.edf,1,1720,1810,90,256.0,440320,463360,440321,463360,23040,"[onset,offset)",chb01-summary.txt,seconds
+chb01_21.edf,1,327,420,93,256.0,83712,107520,83713,107520,23808,"[onset,offset)",chb01-summary.txt,seconds
+chb01_26.edf,1,1862,1963,101,256.0,476672,502528,476673,502528,25856,"[onset,offset)",chb01-summary.txt,seconds

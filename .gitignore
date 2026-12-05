@@ -1,0 +1,19 @@
+# outputs written when the scripts are run (shipped results are in results/)
+/results_R/
+/logs/
+/done/
+/tables/
+data/DJIA_weekly_from_ecp.csv
+# EEG recordings are downloaded with data/eeg/download_eeg.sh (~270 MB)
+data/eeg/*.edf
+# Python and R caches, OS files
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+
+# MIT rebuild (data/mit/build): raw download and rebuilt outputs
+data/mit/build/raw/
+data/mit/build/processed/

@@ -1,0 +1,6 @@
+"group","study","noise","case","n","p","s","m","method","alpha","tol","reps","mean_Khat","sec_per_rep","P_noFalse","n_fail","K","MSE","RI","n_le-3","n_-2","n_-1","n_0","n_+1","n_+2","n_ge+3","det_z1","mae_z1","det_z2","mae_z2","det_z3","mae_z3","spurious_per_rep","det_mean","P_exact"
+"null","null","iid","-",250,1000,NA,NA,"HLLH:kmax=0",26,13,200,0.01,5.34203,0.99,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"null","null","ar1","-",250,1000,NA,NA,"HLLH:kmax=0",26,13,200,2.485,5.643965,0.005,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"crossdep","crossdep","equi0.3","m0",250,1000,NA,0,"HLLH:kmax=0",26,13,200,0.035,5.572465,0.965,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"original","S2","iid","dense",250,1000,NA,NA,"HLLH:kmax=0",26,13,200,2.985,5.58585,NA,0,3,0.015,0.980256546184739,0,0,3,197,0,0,0,1,0.638298373504722,1,1.43934709016316,0.985,2.37280163212741,0,0.995,0.985
+"calibrated","S1","iid","x1",250,1000,NA,1,"HLLH:kmax=0",26,13,200,2.16,5.582175,NA,0,3,0.84,0.906891084337349,0,0,168,32,0,0,0,0.16,2.14196428571429,1,0.59934312038342,1,0.610886456091964,0,0.72,0.16
