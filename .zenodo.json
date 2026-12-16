@@ -1,0 +1,11 @@
+{
+  "title": "HLLH: code and data for component-wise localization and aggregation of change points (v1.1)",
+  "upload_type": "software",
+  "description": "Code and data for HLLH change point detection.",
+  "creators": [
+    {"name": "Li, Sitong"},
+    {"name": "Huang, Jiaqi"},
+    {"name": "Zhu, Lixing"}
+  ],
+  "license": "MIT"
+}
