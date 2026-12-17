@@ -2,14 +2,14 @@
 
 Code and data for
 
-> S. Li, J. Huang and L. Zhu. *HLLH: Component-wise Localization and Aggregation of Change Points in Heterogeneous High-Dimensional Data.*
+> S. Li, J. Huang and L. Zhu. *Component-wise Localization and Aggregation of Change Points in Heterogeneous High-Dimensional Data.*
 
 HLLH locates multiple change points in the mean of an *n* × *p* data matrix. It has two stages:
 
 1. **First stage.** In each component it runs a moving-sum (MOSUM) detector with a componentwise threshold and ridge-ratio screening (IDEA, Algorithms 1 and 2), and then combines the estimated positions with a histogram-based aggregation (HbAG, Algorithm 3).
 2. **Second stage.** It repeats the component-wise detection at a lower threshold to find changes that are weak in every component (Algorithm 4), calibrated by an AR-sieve row permutation that preserves dependence across components and over time.
 
-**Everything in the paper was computed in R**, including HLLH itself (`R/hllh.R`) and every competing method. Each simulation setting uses 200 replications.
+**All simulations and data analyses in the paper were computed in R**, including HLLH itself (`R/hllh.R`) and every competing method; the tables and figures are produced with the Python scripts in `python/`. Each simulation setting uses 200 replications.
 
 ## Quick start
 
